@@ -11,6 +11,7 @@ project:
     - manifest.webmanifest
     - images/icon-192.png
     - images/icon-512.png
+    - images/portadas/*
     - info-bubble.css
     - ultima-visita.js
     - lang-color.js

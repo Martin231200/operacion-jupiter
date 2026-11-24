@@ -13,6 +13,10 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 .libro:hover .portada, .libro:focus-visible .portada { transform: translateY(-5px); box-shadow: inset 9px 0 0 rgba(0,0,0,.22), 0 12px 20px rgba(0,0,0,.32); }
 .portada-python { background: linear-gradient(145deg, #2C5F8A, #183850); }
 .portada-r { background: linear-gradient(145deg, #1B7A5C, #0D4A37); }
+.portada { position: relative; overflow: hidden; }
+.portada-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; z-index: 2; }
+.portada.con-imagen { background: #e9ecef !important; }
+.portada.con-imagen > span { visibility: hidden; }
 .portada-julia { background: linear-gradient(145deg, #7B4EA3, #46285F); }
 .portada-est { background: linear-gradient(145deg, #a8283a, #6e1220); }
 .portada-varios { background: linear-gradient(145deg, #5b6b7d, #2f3b48); }
@@ -33,6 +37,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 <div class="libros-grid">
 <a class="libro" href="https://benlauwens.github.io/ThinkJulia.jl/latest/book.html" target="_blank" rel="noopener" aria-label="Think Julia, de Ben Lauwens y Allen B. Downey. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-julia" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/think-julia.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Julia</span>
 <span class="titulo">Think Julia</span>
 <span class="autor">Ben Lauwens y Allen B. Downey</span>
@@ -45,6 +50,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://juliadatascience.io" target="_blank" rel="noopener" aria-label="Julia Data Science, de Storopoli, Huijzer y Alonso. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-julia" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/julia-data-science.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Julia</span>
 <span class="titulo">Julia Data Science</span>
 <span class="autor">Storopoli, Huijzer y Alonso</span>
@@ -57,6 +63,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/" target="_blank" rel="noopener" aria-label="Introduction to Computational Thinking, de Edelman, Sanders, Sanderson, Schloss y Drake (MIT). Ver curso (se abre en una pestaña nueva)">
 <div class="portada portada-julia" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/computational-thinking-mit.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Julia</span>
 <span class="titulo">Introduction to Computational Thinking</span>
 <span class="autor">Edelman, Sanders, Sanderson, Schloss y Drake (MIT)</span>
@@ -76,6 +83,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 <div class="libros-grid">
 <a class="libro" href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener" aria-label="El tutorial de Python, documentación oficial. Se abre en una pestaña nueva.">
 <div class="portada portada-python" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/tutorial-python.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Python</span>
 <span class="titulo">El tutorial de Python</span>
 <span class="autor">Guido van Rossum y el equipo de Python</span>
@@ -88,6 +96,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://do1.dr-chuck.com/pythonlearn/ES_es/pythonlearn.pdf" target="_blank" rel="noopener" aria-label="Python para todos, de Charles R. Severance. Abrir PDF (se abre en una pestaña nueva)">
 <div class="portada portada-python" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/python-para-todos.png" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Python</span>
 <span class="titulo">Python para todos</span>
 <span class="autor">Charles R. Severance</span>
@@ -100,6 +109,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://automatetheboringstuff.com/" target="_blank" rel="noopener" aria-label="Automate the Boring Stuff with Python, de Al Sweigart. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-python" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/automate-boring-stuff.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Python</span>
 <span class="titulo">Automate the Boring Stuff with Python</span>
 <span class="autor">Al Sweigart</span>
@@ -112,6 +122,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://allendowney.github.io/ThinkPython/" target="_blank" rel="noopener" aria-label="Think Python, 3.ª edición, de Allen B. Downey. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-python" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/think-python-3e.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Python</span>
 <span class="titulo">Think Python, 3.ª edición</span>
 <span class="autor">Allen B. Downey</span>
@@ -124,6 +135,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://pythonnumericalmethods.studentorg.berkeley.edu/notebooks/Index.html" target="_blank" rel="noopener" aria-label="Python Programming and Numerical Methods, de Kong, Siauw y Bayen. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-python" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/python-numerical-methods.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Python</span>
 <span class="titulo">Python Programming and Numerical Methods</span>
 <span class="autor">Kong, Siauw y Bayen</span>
@@ -136,6 +148,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://jakevdp.github.io/PythonDataScienceHandbook/" target="_blank" rel="noopener" aria-label="Python Data Science Handbook, de Jake VanderPlas. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-python" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/python-data-science-handbook.png" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Python</span>
 <span class="titulo">Python Data Science Handbook</span>
 <span class="autor">Jake VanderPlas</span>
@@ -148,6 +161,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://inventwithpython.com/bigbookpython/" target="_blank" rel="noopener" aria-label="The Big Book of Small Python Projects, de Al Sweigart. Se abre en una pestaña nueva.">
 <div class="portada portada-python" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/big-book-small-python-projects.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Python</span>
 <span class="titulo">The Big Book of Small Python Projects</span>
 <span class="autor">Al Sweigart</span>
@@ -167,6 +181,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 <div class="libros-grid">
 <a class="libro" href="https://es.r4ds.hadley.nz/" target="_blank" rel="noopener" aria-label="R para Ciencia de Datos, de Traducción al español de R for Data Science. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-r" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/r-para-ciencia-de-datos.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">R</span>
 <span class="titulo">R para Ciencia de Datos</span>
 <span class="autor">Traducción al español de R for Data Science</span>
@@ -179,6 +194,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://r4ds.hadley.nz/" target="_blank" rel="noopener" aria-label="R for Data Science, 2.ª edición, de Wickham, Çetinkaya-Rundel y Grolemund. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-r" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/r4ds-2e.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">R</span>
 <span class="titulo">R for Data Science, 2.ª edición</span>
 <span class="autor">Wickham, Çetinkaya-Rundel y Grolemund</span>
@@ -191,6 +207,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://adv-r.hadley.nz/" target="_blank" rel="noopener" aria-label="Advanced R, 2.ª edición, de Hadley Wickham. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-r" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/adv-r-2e.png" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">R</span>
 <span class="titulo">Advanced R, 2.ª edición</span>
 <span class="autor">Hadley Wickham</span>
@@ -203,6 +220,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://leanpub.com/rprogramming" target="_blank" rel="noopener" aria-label="R Programming for Data Science, de Roger D. Peng, en Leanpub. Se abre en una pestaña nueva.">
 <div class="portada portada-r" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/r-programming-data-science.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">R</span>
 <span class="titulo">R Programming for Data Science</span>
 <span class="autor">Roger D. Peng</span>
@@ -222,6 +240,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 <div class="libros-grid">
 <a class="libro" href="https://www.openintro.org/" target="_blank" rel="noopener" aria-label="OpenIntro Statistics, de Diez, Barr y Çetinkaya-Rundel. Ir a la página oficial (se abre en una pestaña nueva)">
 <div class="portada portada-est" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/openintro-statistics.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Estadística</span>
 <span class="titulo">OpenIntro Statistics</span>
 <span class="autor">Diez, Barr y Çetinkaya-Rundel</span>
@@ -234,6 +253,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://greenteapress.com/wp/think-stats-3e/" target="_blank" rel="noopener" aria-label="Think Stats, 3.ª edición, de Allen B. Downey. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-est" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/think-stats-3e.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Python</span>
 <span class="titulo">Think Stats, 3.ª edición</span>
 <span class="autor">Allen B. Downey</span>
@@ -246,6 +266,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://www.statlearning.com/" target="_blank" rel="noopener" aria-label="An Introduction to Statistical Learning, de James, Witten, Hastie, Tibshirani (y Taylor). Ir a la página oficial (se abre en una pestaña nueva)">
 <div class="portada portada-est" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/islr.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">R y Python</span>
 <span class="titulo">An Introduction to Statistical Learning</span>
 <span class="autor">James, Witten, Hastie, Tibshirani (y Taylor)</span>
@@ -258,6 +279,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 </a>
 <a class="libro" href="https://cims.nyu.edu/~cfgranda" target="_blank" rel="noopener" aria-label="Probability and Statistics for Data Science, de Carlos Fernandez-Granda, en el sitio del autor. Se abre en una pestaña nueva.">
 <div class="portada portada-est" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/probability-statistics-data-science.jpg" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Estadística</span>
 <span class="titulo">Probability and Statistics for Data Science</span>
 <span class="autor">Carlos Fernandez-Granda</span>
@@ -277,6 +299,7 @@ Libros y cursos de apoyo, de acceso libre y gratuito, para quien quiere profundi
 <div class="libros-grid">
 <a class="libro" href="https://clauswilke.com/dataviz/" target="_blank" rel="noopener" aria-label="Fundamentals of Data Visualization, de Claus O. Wilke. Leer en línea (se abre en una pestaña nueva)">
 <div class="portada portada-varios" aria-hidden="true">
+<img class="portada-img" src="../images/portadas/fundamentals-data-visualization.png" alt="" loading="lazy" onload="this.parentNode.classList.add('con-imagen')" onerror="this.remove()">
 <span class="lang">Visualización</span>
 <span class="titulo">Fundamentals of Data Visualization</span>
 <span class="autor">Claus O. Wilke</span>
@@ -347,5 +370,5 @@ Estos libros forman parte del material que compartió la Dra. Ann Wellens para e
 - *Curso completo de HTML*. Jorge Ferrer, Víctor García y Rodrigo García.
 
 ::: {.callout-note}
-Todos los libros pertenecen a sus autores. Las portadas de esta página son ilustrativas, y los enlaces llevan a las copias que los propios autores publican; si alguno deja de funcionar, avísanos.
+Todos los libros pertenecen a sus autores. Las portadas son de sus editoriales o autores y se muestran sin modificar, solo para identificar cada libro: las de *R for Data Science*, *Advanced R*, *Python Data Science Handbook*, *Think Stats*, *Fundamentals of Data Visualization* y *Python para todos* vienen de los repositorios oficiales de sus autores en GitHub. Donde no hay imagen, se muestra una portada de color. Los enlaces llevan a las copias que los propios autores publican; si alguno deja de funcionar, avísanos.
 :::
