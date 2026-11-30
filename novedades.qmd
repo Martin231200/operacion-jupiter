@@ -17,6 +17,7 @@ Historial de cambios del sitio, del más reciente al más antiguo. Cada entrada 
 - Código en vivo por partes: las páginas con Pyodide y webR explican cómo ejecutar solo una línea o una selección (Ctrl + Enter) y hay dos páginas piloto con celdas pequeñas, «Celdas pequeñas» de Python y de R.
 - «Tutoriales comparativos» también sigue ahora el orden Julia, Python y R.
 - Libros: nuevas entradas de acceso libre (el tutorial oficial de Python, *The Big Book of Small Python Projects*, *R Programming for Data Science* y *Probability and Statistics for Data Science*), portadas con los colores de cada lenguaje y una «Bibliografía de apoyo» con los demás títulos del material de la profesora, sin enlaces de descarga.
+- Libros: las tarjetas muestran la portada real cuando está disponible (por ahora *R for Data Science*, *Advanced R*, *Python Data Science Handbook*, *Think Stats*, *Fundamentals of Data Visualization* y *Python para todos*, tomadas de los repositorios oficiales de sus autores); si no, conservan la portada de color.
 - Créditos del material original en la página de Semblanza.
 - Se retiró de esta página un párrafo que no correspondía al proyecto.
 
